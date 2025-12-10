@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Marks</title>
+</head>
+
+<body>
+    <h2>Progress Card-U.Naga Vijaya</h2>
+    <p>All subject Marks:</p>
+    <label>Telugu : </label>
+    <input type="number" id="telugumarks" placeholder="Telugu"><br><br>
+    <label>Hindhi :</label>
+    <input type="number" id="hindimarks" placeholder="Hindi"><br><br>
+    <label>English :</label>
+    <input type="number" id="englishmarks" placeholder="English"><br><br>
+    <label>Maths: </label>
+    <input type="number" id="mathsmarks" placeholder="Maths"><br><br>
+    <label>Science :</label>
+    <input type="number" id="sciencemarks" placeholder="Science"><br><br>
+
+    <button onclick="totalmarks()">Total Marks</button>
+
+    <h3 id="result"></h3>
+</body>
+    <script>
+        function totalmarks() {
+            let tmarks = document.getElementById("telugumarks").value;
+            let hmarks = document.getElementById("hindimarks").value;
+            let emarks = document.getElementById("englishmarks").value;
+            let mmarks = document.getElementById("mathsmarks").value;
+            let smarks = document.getElementById("sciencemarks").value;
+
+
+            let NagaVijayaMarks = Number(tmarks) + Number(hmarks) +Number(emarks )+ Number(mmarks) +Number(smarks);
+            document.getElementById("result").innerText = "NagaVijayaMarks  :" + NagaVijayaMarks;
+        }
+    </script>
+
+
+</html>
